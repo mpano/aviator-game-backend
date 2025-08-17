@@ -1,0 +1,6 @@
+.idea/
+.github/
+Dockerfile
+.env
+.dockerignore
+.gitignore
